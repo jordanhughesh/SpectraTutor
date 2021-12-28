@@ -1,0 +1,6 @@
+# Temporary files
+*.log
+env/
+.DS_Store
+AGENTS.md
+tmp/
